@@ -5,7 +5,7 @@ Product website for **SPOT**, the app for reporting problems in public spaces wi
 - `/`: introduction, install CTA, silent walkthrough video, municipality collaboration, FAQ
 - `/download`: device-specific installation of SPOT as a web app (PWA) for iPhone, iPad, Android, Windows, Mac and Linux, with a browser fallback
 
-The SPOT application itself is hosted separately at <https://spot-meldpunt.humaneminnow8.chatgpt.site/>; this repository only contains the website. SPOT is distributed **only as a PWA**: there are no native installers.
+The SPOT application itself is hosted separately at <https://spotapp-five.vercel.app/> (login for residents and municipalities); this repository only contains the website. SPOT is distributed **only as a PWA**: there are no native installers.
 
 ## Stack
 
@@ -72,7 +72,7 @@ Or with the CLI: `npx vercel` (preview) and `npx vercel --prod`.
 
 ## Distribution
 
-SPOT is installed from the browser, from the SPOT app's own origin. The website cannot trigger the install prompt across origins, so every install action links to SPOT's `#installeren` page. The previous native installers are retired; see [docs/installer-audit.md](docs/installer-audit.md).
+SPOT is installed from the browser, from the SPOT app's own origin. The website cannot trigger the install prompt across origins, so every install action links to SPOT's `/installeren` page. The previous native installers are retired; see [docs/installer-audit.md](docs/installer-audit.md).
 
 ## Documentation
 

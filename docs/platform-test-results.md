@@ -40,7 +40,7 @@ Screenshots of the real rendered site are in [`screenshots/`](screenshots/); fir
 
 ## SPOT web app: automated (live)
 
-`npm run verify:pwa`: complete report flow, photo upload, emulated geolocation, service worker and (Chromium) installability. Passed in all three engines. See [platform-audit.md](platform-audit.md).
+`npm run verify:pwa` against `https://spotapp-five.vercel.app/`: start page, resident and municipality login forms, registration form, install page, privacy page, service worker and (Chromium) installability with zero errors. Passed in all three engines, with zero console errors and zero non-GET requests. The report flow sits behind a login and was not exercised; no account was created. See [platform-audit.md](platform-audit.md).
 
 ## Compatibility matrix
 
@@ -76,12 +76,12 @@ For each device, open `/download` on the device itself and check:
 - [ ] SPOT opens standalone (no address bar / own window).
 - [ ] Camera: "Foto maken" opens the rear camera; a photo appears in the report.
 - [ ] Location: "Gebruik deze locatie" asks for permission and finds an address.
-- [ ] A report can be completed and appears under "Mijn meldingen".
+- [ ] Log in with a test account; a report can be completed and its status is visible.
+- [ ] A municipality test account sees the report in its own municipality only.
 - [ ] iPhone: also verify with *Open als webapp* off that a plain bookmark results (expected).
 - [ ] Android: verify "Snelkoppeling maken" opens in a Chrome tab (expected) and "Installeren" does not.
 
 ## Known issues
 
 - The walkthrough shows the JavaFX desktop prototype; the web app looks similar but not identical. The caption says so.
-- Firefox logs a Cloudflare cookie warning on the SPOT app's domain (app hosting, not this website).
 - On phones the 5:3 video keeps its ratio, so the app window inside it is small. Cropping was ruled out because the ratio must be preserved.

@@ -11,14 +11,14 @@ A compact product website for SPOT with two routes:
 | `/`         | Introduction, install CTA, walkthrough video, municipality collaboration, FAQ, footer      |
 | `/download` | Device-specific instructions for installing the SPOT web app (PWA), with browser fallback |
 
-The SPOT application itself stays where it is (`https://spot-meldpunt.humaneminnow8.chatgpt.site/`) and is not modified.
+The SPOT application itself stays where it is (`https://spotapp-five.vercel.app/`) and is not modified. The site links to its start page, where residents and municipalities choose how to log in.
 
 ## Research findings that shaped the build
 
 1. **The SPOT web app is a valid, installable PWA.** Chromium reports zero installability errors; manifest, three icons (incl. maskable), service worker and `display: standalone` are all present. See [platform-audit.md](platform-audit.md).
-2. **Reports never leave the device.** The web app stores reports in IndexedDB ("Lokaal opgeslagen") and states it has no municipal link. All copy reflects this.
-3. **The walkthrough video shows the JavaFX desktop prototype**, not the web app. Same five steps, but the prototype adds duplicate detection and a municipality dashboard. The site captions the video accordingly and attributes duplicate detection to the prototype.
-4. **Cross-origin install is impossible.** `beforeinstallprompt` only fires on the app's own origin, so the website cannot trigger installation. Every install action links to SPOT's own `#installeren` page, which shows the native install button when the browser offers it.
+2. **Accounts and municipal routing.** Residents need an account; reports go to staff of the municipality where the problem is and can be followed by status. Municipalities have their own login. (The first version audited stored reports locally only; copy was updated when the site moved to the new app.)
+3. **The walkthrough video shows the JavaFX desktop prototype**, not the web app; the caption says so. Duplicate detection (50 m, file and image hash) is stated in the web app's own privacy statement, so the site describes it as an app feature.
+4. **Cross-origin install is impossible.** `beforeinstallprompt` only fires on the app's own origin, so the website cannot trigger installation. Every install action links to SPOT's own `/installeren` page, which shows the native install button when the browser offers it.
 5. **Pake composition** (measured live, see [design-research.md](design-research.md)): 1000 px column, compact left-aligned hero, pill buttons, demo immediately after a short section heading.
 
 ## Architecture
@@ -54,7 +54,7 @@ tests/                      Playwright (Chromium, Firefox, WebKit) + axe
 | Decision                                     | Reason                                                                                                                |
 | -------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
 | CTA label adapts to the OS ("Installeer op iPhone") | Brief. Server HTML shows "Installeer SPOT"; the client upgrades it. It always links to `/download?platform=…` and never downloads a file. |
-| "Open SPOT om te installeren" → app `#installeren` | Only the app's own origin can install it; that page shows the native prompt when available.                             |
+| "Open SPOT om te installeren" → app `/installeren` | Only the app's own origin can install it; that page shows the native prompt when available.                             |
 | Platform pills wrap instead of scrolling      | All six options stay visible on a 390 px screen.                                                                       |
 | Video `pointer-events: none`, no controls, pause button outside | Non-interactive product animation, while still meeting WCAG 2.2.2 (pause moving content).                   |
 | Reduced motion → poster only                  | The poster is the first frame, so switching between poster and video never jumps.                                      |
@@ -68,7 +68,5 @@ Original scope included rebranded Windows MSI and macOS DMG installers (Pake/Tau
 
 None of these block installation. They are suggestions for the app owner:
 
-1. `apple-mobile-web-app-capable` is deprecated in favour of `mobile-web-app-capable`; adding the newer tag is harmless.
-2. The manifest has no `screenshots` field; Chrome on Android shows a richer install dialog when it does.
-3. The app icon PNGs have no transparency; the separate maskable icon covers Android, so this is cosmetic.
-4. The Cloudflare `__cf_bm` cookie is rejected by Firefox for its domain (console noise only).
+1. The manifest has no `screenshots` field; Chrome on Android shows a richer install dialog when it does.
+2. A public page listing the report categories would let the website name them exactly instead of giving examples.

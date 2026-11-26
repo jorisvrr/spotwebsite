@@ -1,7 +1,7 @@
 import type { Browser, BrowserContextOptions, Page } from "@playwright/test";
 
-export const APP_URL = "https://spot-meldpunt.humaneminnow8.chatgpt.site/";
-export const APP_INSTALL_URL = "https://spot-meldpunt.humaneminnow8.chatgpt.site/#installeren";
+export const APP_URL = "https://spotapp-five.vercel.app/";
+export const APP_INSTALL_URL = "https://spotapp-five.vercel.app/installeren";
 
 export const agents = {
   windowsChrome:

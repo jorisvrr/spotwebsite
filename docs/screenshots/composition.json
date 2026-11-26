@@ -38,7 +38,7 @@
   {
     "name": "home-768x1024",
     "viewport": "768x1024",
-    "videoTop": 478,
+    "videoTop": 500,
     "videoWidth": 704,
     "videoHeight": 422,
     "visiblePercent": 100,
@@ -47,10 +47,10 @@
   {
     "name": "home-390x844",
     "viewport": "390x664",
-    "videoTop": 592,
+    "videoTop": 615,
     "videoWidth": 350,
     "videoHeight": 210,
-    "visiblePercent": 34,
+    "visiblePercent": 23,
     "horizontalOverflow": false
   }
 ]

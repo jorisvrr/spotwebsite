@@ -9,7 +9,7 @@ export function SiteFooter() {
         <div className="max-w-xs">
           <Logo height={24} />
           <p className="mt-4 text-sm leading-relaxed text-muted">
-            Meld problemen in je buurt. SPOT is een prototype in ontwikkeling.
+            Meld problemen in je buurt en volg wat ermee gebeurt.
           </p>
         </div>
         <nav aria-label="Voettekst" className="grid grid-cols-2 gap-x-12 gap-y-2.5 text-sm sm:grid-cols-[auto_auto]">
@@ -27,7 +27,10 @@ export function SiteFooter() {
               <a href={spotApp.url} className="text-body hover:text-ink">Open SPOT</a>
             </li>
             <li>
-              <a href={spotApp.privacyUrl} className="text-body hover:text-ink">Privacy in de app</a>
+              <a href={spotApp.registerUrl} className="text-body hover:text-ink">Account aanmaken</a>
+            </li>
+            <li>
+              <a href={spotApp.privacyUrl} className="text-body hover:text-ink">Privacy</a>
             </li>
             <li>
               <a href={site.repository} className="text-body hover:text-ink">Broncode website</a>

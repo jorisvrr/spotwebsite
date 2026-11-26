@@ -1,77 +1,78 @@
 {
-  "checkedAt": "2026-11-26T13:26:44.692Z",
-  "appUrl": "https://spot-meldpunt.humaneminnow8.chatgpt.site/",
+  "checkedAt": "2026-11-26T18:30:58.723Z",
+  "appUrl": "https://spotapp-five.vercel.app/",
+  "note": "Report flow requires an account and was not exercised; no account was created.",
   "results": [
     {
       "browser": "chromium",
       "version": "159.0.8154.6",
       "consoleErrors": [],
       "nonGetRequests": [],
-      "flow": [
+      "checks": [
         {
-          "step": "open new report",
+          "check": "start page offers resident and municipality",
           "ok": true
         },
         {
-          "step": "camera input requests rear camera",
+          "check": "resident login form",
           "ok": true
         },
         {
-          "step": "upload photo from file",
+          "check": "municipality login form",
           "ok": true
         },
         {
-          "step": "choose problem",
+          "check": "registration form",
           "ok": true
         },
         {
-          "step": "add description",
+          "check": "install page",
           "ok": true
         },
         {
-          "step": "use device location",
-          "ok": true
-        },
-        {
-          "step": "submit (stored locally)",
+          "check": "privacy page states municipal sharing and duplicate check",
           "ok": true
         }
       ],
       "status": 200,
       "https": true,
-      "title": "SPOT",
-      "manifestHref": "./spot.webmanifest",
-      "appleTouchIcon": "./icons/spot-apple.png",
-      "appleCapable": "yes",
-      "serviceWorker": "https://spot-meldpunt.humaneminnow8.chatgpt.site/sw.js",
-      "manifestUrl": "https://spot-meldpunt.humaneminnow8.chatgpt.site/spot.webmanifest",
-      "manifestErrors": [],
+      "title": "Welkom bij SPOT",
+      "manifestHref": "/manifest.webmanifest",
+      "appleTouchIcon": "/icons/spot-apple.png",
+      "serviceWorker": "https://spotapp-five.vercel.app/sw.js",
+      "manifestUrl": "https://spotapp-five.vercel.app/manifest.webmanifest",
       "manifest": {
-        "id": "./",
+        "id": "/",
         "name": "SPOT",
         "short_name": "SPOT",
-        "description": "Meld een probleem in de openbare ruimte.",
+        "description": "Meld problemen in de openbare ruimte en volg de voortgang. Voor gemeenten: meldingen bekijken en afhandelen.",
         "lang": "nl",
-        "scope": "./",
-        "start_url": "./",
+        "dir": "ltr",
+        "scope": "/",
+        "start_url": "/",
         "display": "standalone",
+        "orientation": "any",
         "background_color": "#252525",
         "theme_color": "#252525",
+        "categories": [
+          "utilities",
+          "government"
+        ],
         "icons": [
           {
-            "src": "./icons/spot-192.png",
+            "src": "/icons/spot-192.png",
             "sizes": "192x192",
             "type": "image/png",
             "purpose": "any"
           },
           {
-            "src": "./icons/spot-512.png",
+            "src": "/icons/spot-512.png",
             "sizes": "512x512",
             "type": "image/png",
             "purpose": "any"
           },
           {
-            "src": "./icons/spot-maskable.png",
+            "src": "/icons/spot-maskable.png",
             "sizes": "512x512",
             "type": "image/png",
             "purpose": "maskable"
@@ -81,138 +82,97 @@
       "installabilityErrors": [],
       "manifestIcons": [
         {
-          "src": "./icons/spot-192.png",
+          "src": "/icons/spot-192.png",
           "purpose": "any",
-          "status": 200,
-          "type": "image/png"
+          "status": 200
         },
         {
-          "src": "./icons/spot-512.png",
+          "src": "/icons/spot-512.png",
           "purpose": "any",
-          "status": 200,
-          "type": "image/png"
+          "status": 200
         },
         {
-          "src": "./icons/spot-maskable.png",
+          "src": "/icons/spot-maskable.png",
           "purpose": "maskable",
-          "status": 200,
-          "type": "image/png"
+          "status": 200
         }
-      ],
-      "locationLabel": "Hier ben je |  | Buitenhof 30, 's-Gravenhage",
-      "reportNumber": "SPOT-02482"
+      ]
     },
     {
       "browser": "firefox",
       "version": "159.0",
-      "consoleErrors": [
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/\" line: 0}]",
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/assets/web/leaflet/leaflet.css\" line: 0}]",
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/spot.css\" line: 0}]",
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/app.js\" line: 0}]",
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/assets/web/leaflet/leaflet.js\" line: 0}]",
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/assets/fonts/Inter-Regular.ttf\" line: 0}]",
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/views.js\" line: 0}]",
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/reports.js\" line: 0}]",
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/map.js\" line: 0}]",
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/data.js\" line: 0}]",
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/location.js\" line: 0}]",
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/install.js\" line: 0}]",
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/assets/fonts/InterDisplay-SemiBold.ttf\" line: 0}]",
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/assets/fonts/Inter-SemiBold.ttf\" line: 0}]",
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a60939de5e05671c\" line: 0}]",
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/cdn-cgi/challenge-platform/h/g/scripts/jsd/b9d4778be3d9/main.js?ray=a60939de5e05671c\" line: 0}]",
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/assets/img/meldingen/melding-3.jpg\" line: 0}]",
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/assets/img/meldingen/melding-2.jpg\" line: 0}]",
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/assets/img/meldingen/melding-1.jpg\" line: 0}]",
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/assets/logo.png\" line: 0}]",
-        "[JavaScript Error: \"Cookie “__cf_bm” has been rejected for invalid domain.\" {file: \"https://spot-meldpunt.humaneminnow8.chatgpt.site/cdn-cgi/challenge-platform/h/g/jsd/oneshot/b9d4778be3d9/0.9618523666790647:1795695629:iHbOtrNJGSKMxNwQ22-c_OCAP98ydat8iTarmHRHAJU/a60939de5e05671c\" line: 0}]"
-      ],
+      "consoleErrors": [],
       "nonGetRequests": [],
-      "flow": [
+      "checks": [
         {
-          "step": "open new report",
+          "check": "start page offers resident and municipality",
           "ok": true
         },
         {
-          "step": "camera input requests rear camera",
+          "check": "resident login form",
           "ok": true
         },
         {
-          "step": "upload photo from file",
+          "check": "municipality login form",
           "ok": true
         },
         {
-          "step": "choose problem",
+          "check": "registration form",
           "ok": true
         },
         {
-          "step": "add description",
+          "check": "install page",
           "ok": true
         },
         {
-          "step": "use device location",
-          "ok": true
-        },
-        {
-          "step": "submit (stored locally)",
+          "check": "privacy page states municipal sharing and duplicate check",
           "ok": true
         }
       ],
       "status": 200,
       "https": true,
-      "title": "SPOT",
-      "manifestHref": "./spot.webmanifest",
-      "appleTouchIcon": "./icons/spot-apple.png",
-      "appleCapable": "yes",
-      "serviceWorker": "https://spot-meldpunt.humaneminnow8.chatgpt.site/sw.js",
-      "locationLabel": "Hier ben je |  | Buitenhof 30, 's-Gravenhage",
-      "reportNumber": "SPOT-02482"
+      "title": "Welkom bij SPOT",
+      "manifestHref": "/manifest.webmanifest",
+      "appleTouchIcon": "/icons/spot-apple.png",
+      "serviceWorker": "https://spotapp-five.vercel.app/sw.js"
     },
     {
       "browser": "webkit",
       "version": "27.2",
       "consoleErrors": [],
       "nonGetRequests": [],
-      "flow": [
+      "checks": [
         {
-          "step": "open new report",
+          "check": "start page offers resident and municipality",
           "ok": true
         },
         {
-          "step": "camera input requests rear camera",
+          "check": "resident login form",
           "ok": true
         },
         {
-          "step": "upload photo from file",
+          "check": "municipality login form",
           "ok": true
         },
         {
-          "step": "choose problem",
+          "check": "registration form",
           "ok": true
         },
         {
-          "step": "add description",
+          "check": "install page",
           "ok": true
         },
         {
-          "step": "use device location",
-          "ok": true
-        },
-        {
-          "step": "submit (stored locally)",
+          "check": "privacy page states municipal sharing and duplicate check",
           "ok": true
         }
       ],
       "status": 200,
       "https": true,
-      "title": "SPOT",
-      "manifestHref": "./spot.webmanifest",
-      "appleTouchIcon": "./icons/spot-apple.png",
-      "appleCapable": "yes",
-      "serviceWorker": "https://spot-meldpunt.humaneminnow8.chatgpt.site/sw.js",
-      "locationLabel": "Hier ben je |  | Buitenhof 30, 's-Gravenhage",
-      "reportNumber": "SPOT-02482"
+      "title": "Welkom bij SPOT",
+      "manifestHref": "/manifest.webmanifest",
+      "appleTouchIcon": "/icons/spot-apple.png",
+      "serviceWorker": "https://spotapp-five.vercel.app/sw.js"
     }
   ]
 }

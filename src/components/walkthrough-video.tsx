@@ -111,7 +111,7 @@ export function WalkthroughVideo() {
         </video>
       </div>
       <figcaption className="mt-3 flex items-start justify-between gap-4 text-sm text-muted">
-        <span>Opname van het SPOT-prototype. De webapp volgt dezelfde stappen.</span>
+        <span>Opname van het SPOT-prototype.</span>
         <button
           type="button"
           onClick={toggle}

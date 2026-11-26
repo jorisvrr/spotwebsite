@@ -8,11 +8,13 @@
 
 export const spotApp = {
   name: "SPOT",
-  url: "https://spot-meldpunt.humaneminnow8.chatgpt.site/",
+  /** Start of the app: choose resident or municipality, then log in. */
+  url: "https://spotapp-five.vercel.app/",
   /** SPOT's own install page. It shows the browser's native install button when available. */
-  installUrl: "https://spot-meldpunt.humaneminnow8.chatgpt.site/#installeren",
-  privacyUrl: "https://spot-meldpunt.humaneminnow8.chatgpt.site/#privacy",
-  displayHost: "spot-meldpunt.humaneminnow8.chatgpt.site",
+  installUrl: "https://spotapp-five.vercel.app/installeren",
+  registerUrl: "https://spotapp-five.vercel.app/registreren",
+  privacyUrl: "https://spotapp-five.vercel.app/privacy",
+  displayHost: "spotapp-five.vercel.app",
 } as const;
 
 export const site = {

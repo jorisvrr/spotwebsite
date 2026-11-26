@@ -4,12 +4,12 @@ import { InstallButton } from "@/components/install-button";
 import { WalkthroughVideo } from "@/components/walkthrough-video";
 import { spotApp } from "@/config/spot";
 
-const meta = ["Gratis", "Geen account nodig", "iPhone, iPad, Android, Windows, Mac en Linux", "Zonder appstore"];
+const meta = ["Gratis", "Volg de status van je melding", "iPhone, iPad, Android, Windows, Mac en Linux", "Zonder appstore"];
 
 const flow = [
   {
     who: "Bewoner",
-    text: "Ziet een probleem in de buurt en maakt er een foto van.",
+    text: "Ziet een probleem in de buurt, maakt er een foto van en volgt daarna de status.",
   },
   {
     who: "SPOT",
@@ -17,8 +17,7 @@ const flow = [
   },
   {
     who: "Gemeente",
-    text: "Kan meldingen beoordelen, bundelen en oppakken.",
-    planned: true,
+    text: "Bekijkt en behandelt de meldingen uit de eigen gemeente in een aparte omgeving.",
   },
 ];
 
@@ -81,9 +80,6 @@ export default function Home() {
               <div className="flex items-center gap-2">
                 <span className="text-sm tabular-nums text-muted">{String(index + 1).padStart(2, "0")}</span>
                 <h3 className="text-[17px] font-medium">{step.who}</h3>
-                {step.planned ? (
-                  <span className="ml-auto rounded-full border border-line px-2 py-0.5 text-xs text-muted">Beoogd</span>
-                ) : null}
               </div>
               <p className="mt-3 text-[15px] leading-relaxed">{step.text}</p>
               {index < flow.length - 1 ? (
@@ -98,20 +94,20 @@ export default function Home() {
 
         <div className="mt-12 grid gap-10 md:grid-cols-2 md:gap-14">
           <div>
-            <h3 className="text-[17px] font-medium">Wat SPOT nu doet</h3>
+            <h3 className="text-[17px] font-medium">De juiste gemeente</h3>
             <p className="mt-2 text-[15px] leading-relaxed">
-              De webapp begeleidt je stap voor stap: foto, soort probleem, toelichting, locatie en een laatste controle.
-              Adressen komen uit PDOK, de geodienst van de Nederlandse overheid. Je meldingen worden op je eigen apparaat
-              bewaard. Er is nog geen koppeling met een gemeente.
+              Een melding gaat alleen naar medewerkers van de gemeente waar het probleem is. Die gemeente volgt uit de
+              locatie van de melding, niet uit je woonadres. Gemeentemedewerkers loggen in met een eigen account en zien
+              alleen meldingen uit hun eigen gemeente. Andere bewoners zien op de kaart alleen het soort probleem, de straat
+              en de status.
             </p>
           </div>
           <div>
-            <h3 className="text-[17px] font-medium">Waar SPOT naartoe werkt</h3>
+            <h3 className="text-[17px] font-medium">Dubbele meldingen herkennen</h3>
             <p className="mt-2 text-[15px] leading-relaxed">
-              Het SPOT-prototype voor gemeenten herkent mogelijke dubbele meldingen. Een nieuwe melding wordt vergeleken met
-              eerdere meldingen binnen 50 meter, op foto en op omschrijving. Is de overeenkomst groot, dan komen de meldingen
-              bij hetzelfde probleem. Bij twijfel beslist een medewerker. Zo ziet een gemeente in één oogopslag wat er in een
-              buurt speelt.
+              SPOT vergelijkt elke nieuwe melding met meldingen binnen 50 meter. Foto’s worden daarbij op de server
+              vergeleken aan de hand van een bestands- en beeldhash, zonder AI-beeldherkenning. Zo herkent SPOT meldingen
+              over hetzelfde probleem en houdt een gemeente overzicht over wat er in een buurt speelt.
             </p>
           </div>
         </div>

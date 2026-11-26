@@ -79,13 +79,13 @@ test.describe("Homepage", () => {
     await page.context().close();
   });
 
-  test("municipality section separates current and intended functionality", async ({ page }) => {
+  test("municipality section explains routing and duplicate detection", async ({ page }) => {
     await page.goto("/");
     const section = page.locator("#gemeenten");
     await expect(section.getByText("Bewoner", { exact: true })).toBeVisible();
     await expect(section.getByText("Gemeente", { exact: true })).toBeVisible();
-    await expect(section.getByText("Beoogd")).toBeVisible();
-    await expect(section.getByText("Er is nog geen koppeling met een gemeente.")).toBeVisible();
+    await expect(section.getByRole("heading", { name: "Dubbele meldingen herkennen" })).toBeVisible();
+    await expect(section.getByText(/alleen naar medewerkers van de gemeente waar het probleem is/)).toBeVisible();
   });
 });
 

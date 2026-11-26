@@ -1,0 +1,56 @@
+[
+  {
+    "name": "home-1440x900",
+    "viewport": "1440x900",
+    "videoTop": 449,
+    "videoWidth": 1000,
+    "videoHeight": 600,
+    "visiblePercent": 75,
+    "horizontalOverflow": false
+  },
+  {
+    "name": "home-1536x864",
+    "viewport": "1536x864",
+    "videoTop": 449,
+    "videoWidth": 1000,
+    "videoHeight": 600,
+    "visiblePercent": 69,
+    "horizontalOverflow": false
+  },
+  {
+    "name": "home-1920x1080",
+    "viewport": "1920x1080",
+    "videoTop": 449,
+    "videoWidth": 1000,
+    "videoHeight": 600,
+    "visiblePercent": 100,
+    "horizontalOverflow": false
+  },
+  {
+    "name": "home-1024x768",
+    "viewport": "1024x768",
+    "videoTop": 449,
+    "videoWidth": 960,
+    "videoHeight": 576,
+    "visiblePercent": 55,
+    "horizontalOverflow": false
+  },
+  {
+    "name": "home-768x1024",
+    "viewport": "768x1024",
+    "videoTop": 478,
+    "videoWidth": 704,
+    "videoHeight": 422,
+    "visiblePercent": 100,
+    "horizontalOverflow": false
+  },
+  {
+    "name": "home-390x844",
+    "viewport": "390x664",
+    "videoTop": 592,
+    "videoWidth": 350,
+    "videoHeight": 210,
+    "visiblePercent": 34,
+    "horizontalOverflow": false
+  }
+]

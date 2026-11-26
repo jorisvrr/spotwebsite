@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+/*
+ * SPOT design tokens.
+ * Colours are sampled from the official SPOT assets:
+ *   navy  #222B3B  app icon background
+ *   slate #4E5A72  wordmark
+ *   blue  #6589E9  centre dot of the mark
+ *   cyan  #8BDFFF  inner arc / app accent
+ * Text colours are tuned for WCAG AA on the page background.
+ */
+@theme {
+  --color-page: #f6f7f9;
+  --color-surface: #ffffff;
+  --color-ink: #1b2230;
+  --color-body: #4e5a72;
+  --color-muted: #5f6a80;
+  --color-line: #dfe3ea;
+  --color-line-strong: #c9cfda;
+  --color-navy: #222b3b;
+  --color-navy-hover: #303b50;
+  --color-blue: #6589e9;
+  --color-link: #3159c9;
+  --color-cyan: #8bdfff;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: var(--font-inter-display), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-card: 14px;
+  --radius-media: 16px;
+}
+
+@layer base {
+  html {
+    background: var(--color-page);
+    color: var(--color-body);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: 96px;
+    font-feature-settings: "cv11", "ss01";
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  body {
+    min-height: 100dvh;
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--color-cyan) 55%, white);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-link);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    color: var(--color-ink);
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@layer components {
+  /* One horizontal grid for every section. */
+  .container-spot {
+    width: 100%;
+    max-width: calc(1000px + 2 * var(--gutter));
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+    --gutter: 20px;
+  }
+
+  @media (min-width: 640px) {
+    .container-spot {
+      --gutter: 32px;
+    }
+  }
+
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    min-height: 48px;
+    padding-inline: 1.5rem;
+    border-radius: 999px;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1;
+    white-space: nowrap;
+    transition:
+      background-color 150ms ease,
+      border-color 150ms ease,
+      color 150ms ease;
+  }
+
+  .button-primary {
+    background: var(--color-navy);
+    color: #fff;
+  }
+
+  .button-primary:hover {
+    background: var(--color-navy-hover);
+  }
+
+  .button-secondary {
+    background: var(--color-surface);
+    color: var(--color-ink);
+    border: 1px solid var(--color-line-strong);
+  }
+
+  .button-secondary:hover {
+    border-color: var(--color-body);
+  }
+
+  .text-link {
+    color: var(--color-link);
+    text-decoration-line: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    text-decoration-color: color-mix(in srgb, var(--color-link) 35%, transparent);
+    transition: text-decoration-color 150ms ease;
+  }
+
+  .text-link:hover {
+    text-decoration-color: currentColor;
+  }
+
+  .eyebrow-dot {
+    display: inline-block;
+    width: 3px;
+    height: 3px;
+    border-radius: 999px;
+    background: currentColor;
+    opacity: 0.6;
+    vertical-align: middle;
+  }
+
+  /* FAQ accordion: native <details>, animated where the browser supports it. */
+  .faq-item::details-content {
+    block-size: 0;
+    overflow: hidden;
+    transition:
+      block-size 220ms ease,
+      content-visibility 220ms allow-discrete;
+  }
+
+  .faq-item[open]::details-content {
+    block-size: auto;
+  }
+
+  @supports (interpolate-size: allow-keywords) {
+    .faq-list {
+      interpolate-size: allow-keywords;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .faq-item::details-content {
+      transition: none;
+    }
+  }
+
+  .faq-item summary {
+    list-style: none;
+  }
+
+  .faq-item summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .faq-item[open] .faq-chevron {
+    transform: rotate(180deg);
+  }
+}

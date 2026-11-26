@@ -1,0 +1,39 @@
+# dependencies
+node_modules/
+
+# Next.js / build output
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# testing
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# environment and secrets
+.env
+.env*.local
+*.pem
+*.p12
+*.pfx
+*.key
+*.cer
+*.mobileprovision
+
+# local-only material (private, oversized or superseded)
+backups/
+references/
+assets/installers/
+assets/video/source/
+docs/screenshots/_scratch/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.vercel

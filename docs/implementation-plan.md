@@ -11,7 +11,7 @@ A compact product website for SPOT with two routes:
 | `/`         | Introduction, install CTA, walkthrough video, municipality collaboration, FAQ, footer      |
 | `/download` | Device-specific instructions for installing the SPOT web app (PWA), with browser fallback |
 
-The SPOT application itself stays where it is (`https://spotapp-five.vercel.app/`) and is not modified. The site links to its start page, where residents and municipalities choose how to log in.
+The SPOT application itself stays where it is (`https://spot-tawny-zeta.vercel.app/`) and is not modified. The site links to its start page, where residents and municipalities choose how to log in.
 
 ## Research findings that shaped the build
 

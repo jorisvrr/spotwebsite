@@ -40,7 +40,7 @@ Screenshots of the real rendered site are in [`screenshots/`](screenshots/); fir
 
 ## SPOT web app: automated (live)
 
-`npm run verify:pwa` against `https://spotapp-five.vercel.app/`: start page, resident and municipality login forms, registration form, install page, privacy page, service worker and (Chromium) installability with zero errors. Passed in all three engines, with zero console errors and zero non-GET requests. The report flow sits behind a login and was not exercised; no account was created. See [platform-audit.md](platform-audit.md).
+`npm run verify:pwa` against `https://spot-tawny-zeta.vercel.app/`: start page, resident and municipality login forms, registration form, install page, privacy page, service worker and (Chromium) installability with zero errors. Passed in all three engines, with zero console errors and zero non-GET requests. The report flow sits behind a login and was not exercised; no account was created. See [platform-audit.md](platform-audit.md).
 
 ## Compatibility matrix
 

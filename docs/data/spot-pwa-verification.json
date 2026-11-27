@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-11-26T18:30:58.723Z",
-  "appUrl": "https://spotapp-five.vercel.app/",
+  "checkedAt": "2026-11-27T07:57:23.097Z",
+  "appUrl": "https://spot-tawny-zeta.vercel.app/",
   "note": "Report flow requires an account and was not exercised; no account was created.",
   "results": [
     {
@@ -39,8 +39,8 @@
       "title": "Welkom bij SPOT",
       "manifestHref": "/manifest.webmanifest",
       "appleTouchIcon": "/icons/spot-apple.png",
-      "serviceWorker": "https://spotapp-five.vercel.app/sw.js",
-      "manifestUrl": "https://spotapp-five.vercel.app/manifest.webmanifest",
+      "serviceWorker": "https://spot-tawny-zeta.vercel.app/sw.js",
+      "manifestUrl": "https://spot-tawny-zeta.vercel.app/manifest.webmanifest",
       "manifest": {
         "id": "/",
         "name": "SPOT",
@@ -134,7 +134,7 @@
       "title": "Welkom bij SPOT",
       "manifestHref": "/manifest.webmanifest",
       "appleTouchIcon": "/icons/spot-apple.png",
-      "serviceWorker": "https://spotapp-five.vercel.app/sw.js"
+      "serviceWorker": "https://spot-tawny-zeta.vercel.app/sw.js"
     },
     {
       "browser": "webkit",
@@ -172,7 +172,7 @@
       "title": "Welkom bij SPOT",
       "manifestHref": "/manifest.webmanifest",
       "appleTouchIcon": "/icons/spot-apple.png",
-      "serviceWorker": "https://spotapp-five.vercel.app/sw.js"
+      "serviceWorker": "https://spot-tawny-zeta.vercel.app/sw.js"
     }
   ]
 }

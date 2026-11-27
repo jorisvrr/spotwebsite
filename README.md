@@ -5,7 +5,7 @@ Product website for **SPOT**, the app for reporting problems in public spaces wi
 - `/`: introduction, install CTA, silent walkthrough video, municipality collaboration, FAQ
 - `/download`: device-specific installation of SPOT as a web app (PWA) for iPhone, iPad, Android, Windows, Mac and Linux, with a browser fallback
 
-The SPOT application itself is hosted separately at <https://spotapp-five.vercel.app/> (login for residents and municipalities); this repository only contains the website. SPOT is distributed **only as a PWA**: there are no native installers.
+The SPOT application itself is hosted separately at <https://spot-tawny-zeta.vercel.app/> (login for residents and municipalities); this repository only contains the website. SPOT is distributed **only as a PWA**: there are no native installers.
 
 ## Stack
 

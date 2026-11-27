@@ -1,6 +1,6 @@
 # Platform audit: SPOT web app as a PWA
 
-App: `https://spotapp-five.vercel.app/` (Next.js on Vercel). Audited read-only on 26 Nov 2026. Raw results are in [`data/spot-pwa-verification.json`](data/spot-pwa-verification.json); rerun with `npm run verify:pwa`.
+App: `https://spot-tawny-zeta.vercel.app/` (Next.js on Vercel). Audited read-only on 26 Nov 2026. Raw results are in [`data/spot-pwa-verification.json`](data/spot-pwa-verification.json); rerun with `npm run verify:pwa`.
 
 The site originally linked to an earlier SPOT build (`spot-meldpunt.humaneminnow8.chatgpt.site`, local-only reports, no accounts). It now links to this version, and all copy has been updated to match.
 

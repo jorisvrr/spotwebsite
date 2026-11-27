@@ -9,12 +9,12 @@
 export const spotApp = {
   name: "SPOT",
   /** Start of the app: choose resident or municipality, then log in. */
-  url: "https://spotapp-five.vercel.app/",
+  url: "https://spot-tawny-zeta.vercel.app/",
   /** SPOT's own install page. It shows the browser's native install button when available. */
-  installUrl: "https://spotapp-five.vercel.app/installeren",
-  registerUrl: "https://spotapp-five.vercel.app/registreren",
-  privacyUrl: "https://spotapp-five.vercel.app/privacy",
-  displayHost: "spotapp-five.vercel.app",
+  installUrl: "https://spot-tawny-zeta.vercel.app/installeren",
+  registerUrl: "https://spot-tawny-zeta.vercel.app/registreren",
+  privacyUrl: "https://spot-tawny-zeta.vercel.app/privacy",
+  displayHost: "spot-tawny-zeta.vercel.app",
 } as const;
 
 export const site = {

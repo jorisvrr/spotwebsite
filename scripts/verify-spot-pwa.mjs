@@ -13,7 +13,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const APP_URL = "https://spotapp-five.vercel.app/";
+const APP_URL = "https://spot-tawny-zeta.vercel.app/";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
 async function inspect(name, browserType) {
